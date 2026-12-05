@@ -1,0 +1,16 @@
+{
+  "IDAMetadataDescriptorVersion": 1,
+  "plugin": {
+    "name": "AntiDebugSeeker",
+    "entryPoint": "AntiDebugSeeker.py",
+    "version": "1.0.0",
+    "description": "Detects anti-debugging techniques and APIs in the current IDA database.",
+    "categories": [
+      "analysis"
+    ],
+    "idaVersions": [
+      "9.0",
+      "9.5"
+    ]
+  }
+}
